@@ -5,9 +5,9 @@
     "mode": "integrado",
     "package": "tv.dumbtv.home",
     "source": "https://github.com/humblemuzzu/dumbtv",
-    "version": "1.10-es",
-    "apk_url": "https://github.com/NeXoDevLab/tvlibre/releases/download/v0.2.0/dumbtv-home-1.10-es.apk",
-    "sha256": "1891300252766be49b75a2afc41eb6d28382cf51e9aa3addf0f66e4f81e9e186",
+    "version": "1.13-es",
+    "apk_url": "https://github.com/NeXoDevLab/TVLibre/releases/download/v0.3.0/dumbtv-home-1.13-es.apk",
+    "sha256": "9f9dd5ad3e2ec52655fe55d4ec51219f602592c7b588b7e2339fc0dccdee10e9",
     "note": "Traducción local MIT; firma diferente de la versión oficial. Home depende del firmware."
   },
   {
@@ -16,9 +16,9 @@
     "mode": "integrado",
     "package": "tv.dumbtv.home",
     "source": "https://github.com/humblemuzzu/dumbtv",
-    "version": "1.10",
-    "apk_url": "https://github.com/humblemuzzu/dumbtv/releases/download/launcher-v1.10/dumbtv-home.apk",
-    "sha256": "9ff9e1ba4e658c48d433327f465b4cf8f9d49c61d159488d7e4639fa81522b22",
+    "version": "1.13",
+    "apk_url": "https://github.com/humblemuzzu/dumbtv/releases/download/launcher-v1.13/dumbtv-home.apk",
+    "sha256": "b57cbd0a3afce42e62d5fabadc532e4552b0b0bdca8c33dd1e10bfae39c0a025",
     "note": "Versión fijada de origen; no se cambia automáticamente a latest."
   },
   {
@@ -35,7 +35,7 @@
     "mode": "referencia externa",
     "package": "com.gathin.tvhome",
     "source": "https://github.com/Gathin23/cleanyourtv",
-    "note": "Interfaz para Android TV/Google TV. Su integración Fire TV se limita a la limpieza según su documentación."
+    "note": "Android TV/Google TV; upstream documenta stock_home_redirect en AFTKM/Fire OS 8 para superponer su inicio al de Amazon. Integración externa, sin validación propia de TVLibre."
   },
   {
     "id": "flauncher",

@@ -7,6 +7,7 @@
 
     <!-- Home screen -->
     <string name="options">Options</string>
+    <string name="art">Art</string>
     <string name="settings">Settings</string>
     <string name="row_apps">Apps</string>
     <string name="row_inputs">Inputs</string>
@@ -116,6 +117,11 @@
     <string name="choice_switch_auto">Automatic</string>
     <string name="choice_switch_tv">The TV\'s app</string>
     <string name="choice_switch_home">dumbtv home</string>
+    <string name="choice_wake_input">Show on startup</string>
+    <string name="choice_wake_input_home">Home screen</string>
+    <string name="choice_idle_input">Switch to startup input after</string>
+    <string name="choice_idle_input_off">Off</string>
+    <string name="choice_idle_input_minutes">%1$s min</string>
     <string name="choice_background">Background</string>
     <string name="choice_background_black">Black</string>
     <string name="choice_background_graphite">Graphite</string>
@@ -123,6 +129,8 @@
     <string name="choice_background_image">Image file</string>
     <string name="choice_background_adaptive">Adaptive solid</string>
     <string name="choice_background_adaptive_tint">Adaptive wallpaper tint</string>
+    <string name="choice_background_aurora">Aurora</string>
+    <string name="choice_background_video">Video file</string>
     <string name="choice_dim">Image dim</string>
     <string name="choice_rotate">Wallpaper rotation</string>
     <string name="choice_rotate_off">Off</string>
@@ -136,6 +144,9 @@
     <string name="choice_tile_style">App tile style</string>
     <string name="choice_tile_style_original">Original</string>
     <string name="choice_tile_style_afterglow">Afterglow</string>
+    <string name="choice_tile_fill">Tile fill</string>
+    <string name="choice_tile_fill_clear">See-through</string>
+    <string name="choice_tile_fill_solid">Solid</string>
     <string name="choice_chips">Chip style</string>
     <string name="choice_chips_text">Text</string>
     <string name="choice_chips_icons">Icons</string>
@@ -148,6 +159,9 @@
     <string name="choice_library">Library banner</string>
     <string name="choice_library_on">Shown</string>
     <string name="choice_library_off">Hidden</string>
+    <string name="choice_art">Art mode</string>
+    <string name="choice_art_off">Off</string>
+    <string name="choice_art_on">On</string>
     <string name="choice_filter_watch">Keep personalDNSfilter running</string>
     <string name="choice_filter_watch_off">Off</string>
     <string name="choice_filter_watch_on">On</string>

@@ -14,6 +14,7 @@ import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
+import android.util.Log;
 import android.view.View;
 import android.view.ViewTreeObserver;
 import android.view.WindowManager;
@@ -54,6 +55,12 @@ public final class Guard extends AccessibilityService {
 
     private static volatile boolean paused;
     private static Guard running;
+    /**
+     * elapsedRealtime of the last screen-on, 0 once {@link Home} has acted on it. Home reads it to
+     * go on to the {@code wake_input} from home.conf; the resume and the broadcast arrive in either
+     * order, so both sides check.
+     */
+    static volatile long wokeAt;
 
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final Runnable uncover = this::uncover;
@@ -65,7 +72,10 @@ public final class Guard extends AccessibilityService {
     private final BroadcastReceiver screenOn = new BroadcastReceiver() {
         @Override
         public void onReceive(Context c, Intent i) {
-            if (!paused && onAmazonHome && !Home.inFront) launchWhenCovered();
+            wokeAt = SystemClock.elapsedRealtime();
+            log("screen on");
+            if (Home.inFront) Home.woke();
+            else if (!paused && onAmazonHome) launchWhenCovered();
         }
     };
 
@@ -154,6 +164,7 @@ public final class Guard extends AccessibilityService {
         if (e.getEventType() != AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED) return;
         CharSequence pkg = e.getPackageName(), cls = e.getClassName();
         if (pkg == null) return;
+        log("window " + pkg + "/" + cls);
         if (!AMAZON.contentEquals(pkg)) {
             if ("com.android.systemui".contentEquals(pkg) || "android".contentEquals(pkg)) return;
             boolean own = getPackageName().contentEquals(pkg);
@@ -199,6 +210,7 @@ public final class Guard extends AccessibilityService {
      * after the window's relayout. A short fallback covers a window that never draws.
      */
     private void launchWhenCovered() {
+        log("bringing dumbtv home up");
         handler.removeCallbacks(launch);
         if (cover == null) {
             home(this);
@@ -235,6 +247,12 @@ public final class Guard extends AccessibilityService {
     private void uncover() {
         handler.removeCallbacks(uncover);
         if (cover != null) cover.setVisibility(View.GONE);
+    }
+
+    /** What Guard knew at each step, for `adb logcat -s dumbtv` when HOME lands on Amazon's home. */
+    private void log(String what) {
+        Log.i("dumbtv", "guard: " + what + " (amazonHome=" + onAmazonHome + " paused=" + paused
+                + " homeInFront=" + Home.inFront + ")");
     }
 
     @Override

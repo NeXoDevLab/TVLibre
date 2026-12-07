@@ -5,6 +5,7 @@
 
     <!-- Home screen -->
     <string name="options">Opzioni</string>
+    <string name="art">Arte</string>
     <string name="settings">Impostazioni</string>
     <string name="row_apps">App</string>
     <string name="row_inputs">Ingressi</string>
@@ -114,6 +115,11 @@
     <string name="choice_switch_auto">Automatico</string>
     <string name="choice_switch_tv">App della TV</string>
     <string name="choice_switch_home">dumbtv home</string>
+    <string name="choice_wake_input">Mostra all\'avvio</string>
+    <string name="choice_wake_input_home">Schermata iniziale</string>
+    <string name="choice_idle_input">Passa all\'ingresso iniziale dopo</string>
+    <string name="choice_idle_input_off">Disattivato</string>
+    <string name="choice_idle_input_minutes">%1$s min</string>
     <string name="choice_background">Sfondo</string>
     <string name="choice_background_black">Nero</string>
     <string name="choice_background_graphite">Grafite</string>
@@ -121,6 +127,8 @@
     <string name="choice_background_image">Immagine</string>
     <string name="choice_background_adaptive">Colore adattivo</string>
     <string name="choice_background_adaptive_tint">Immagine con velatura adattiva</string>
+    <string name="choice_background_aurora">Aurora boreale</string>
+    <string name="choice_background_video">Video</string>
     <string name="choice_dim">Oscuramento immagine</string>
     <string name="choice_rotate">Cambio sfondo</string>
     <string name="choice_rotate_off">Spento</string>
@@ -134,6 +142,9 @@
     <string name="choice_tile_style">Stile tessere app</string>
     <string name="choice_tile_style_original">Originale</string>
     <string name="choice_tile_style_afterglow">Afterglow</string>
+    <string name="choice_tile_fill">Sfondo tessere</string>
+    <string name="choice_tile_fill_clear">Trasparente</string>
+    <string name="choice_tile_fill_solid">Pieno</string>
     <string name="choice_chips">Stile pulsanti</string>
     <string name="choice_chips_text">Testo</string>
     <string name="choice_chips_icons">Icone</string>
@@ -146,4 +157,7 @@
     <string name="choice_library">Banner libreria</string>
     <string name="choice_library_on">Visibile</string>
     <string name="choice_library_off">Nascosto</string>
+    <string name="choice_art">Modalità Arte</string>
+    <string name="choice_art_off">Spenta</string>
+    <string name="choice_art_on">Accesa</string>
 </resources>

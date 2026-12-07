@@ -1,13 +1,13 @@
 {
   "project": "dumbtv",
   "url": "https://github.com/humblemuzzu/dumbtv",
-  "commit": "b35f3ade7b92d03357ce191844525b3448e57285",
-  "version": "1.10",
-  "local_version": "1.10-es",
+  "commit": "c958e1b78bdc64441fd2d5e14a5954e1b909818d",
+  "version": "1.13",
+  "local_version": "1.13-es",
   "changes": [
-    "Versión local 1.10-es y código 12; firma de distribución española conservada",
-    "Traducción española de upstream revisada e integrada",
-    "Supervisión de personalDNSfilter opcional y desactivada por defecto; no inicia una VPN sin elección"
+    "Integración de dumbtv 1.13; versión local 1.13-es, código 15",
+    "Español de upstream y supervisión DNS opcional conservados; filter_watch=off por defecto",
+    "Modo arte y selección de entrada por inactividad opcionales; sin permisos nuevos de internet"
   ],
   "license": "MIT",
   "package": "tv.dumbtv.home"

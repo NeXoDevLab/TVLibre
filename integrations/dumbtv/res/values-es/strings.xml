@@ -5,6 +5,7 @@
 
     <!-- Pantalla de inicio -->
     <string name="options">Opciones</string>
+    <string name="art">Arte</string>
     <string name="settings">Ajustes</string>
     <string name="row_apps">Apps</string>
     <string name="row_inputs">Entradas</string>
@@ -17,8 +18,8 @@
     <string name="tile_pin">Fijar</string>
     <string name="tile_unpin">Dejar de fijar</string>
     <string name="tile_icon">Icono</string>
-    <string name="tile_app_info">Info de la app</string>
-    <string name="move_needs_order">El orden de apps es Usadas recientemente. Elige Tu orden en Opciones para mover mosaicos.</string>
+    <string name="tile_app_info">Información de la app</string>
+    <string name="move_needs_order">El orden de apps está en Recientes. Elige Tu orden en Opciones para mover mosaicos.</string>
     <string name="hidden_toast">Oculta. Puedes volver a mostrarla desde Opciones.</string>
     <string name="unpinned_toast">Ya no está fijada. Búscala en Todas las apps.</string>
     <string name="rename_title">Renombrar</string>
@@ -83,10 +84,10 @@
     <string name="choice_accent_pink">Rosa</string>
     <string name="choice_accent_violet">Violeta</string>
     <string name="choice_tiles">Tamaño de mosaicos</string>
-    <string name="choice_tiles_small">Chico</string>
+    <string name="choice_tiles_small">Pequeño</string>
     <string name="choice_tiles_medium">Mediano</string>
     <string name="choice_tiles_large">Grande</string>
-    <string name="choice_layout">Diseño</string>
+    <string name="choice_layout">Disposición</string>
     <string name="choice_layout_rows">Filas</string>
     <string name="choice_layout_grid">Cuadrícula</string>
     <string name="choice_position">Posición de apps</string>
@@ -94,9 +95,9 @@
     <string name="choice_position_bottom">Abajo</string>
     <string name="choice_order">Orden de apps</string>
     <string name="choice_order_custom">Tu orden</string>
-    <string name="choice_order_recent">Usadas recientemente</string>
+    <string name="choice_order_recent">Recientes</string>
     <string name="choice_labels">Nombres de apps</string>
-    <string name="choice_labels_focus">Al seleccionar</string>
+    <string name="choice_labels_focus">Al enfocar</string>
     <string name="choice_labels_always">Siempre</string>
     <string name="choice_labels_never">Nunca</string>
     <string name="choice_clock">Reloj</string>
@@ -113,6 +114,11 @@
     <string name="choice_switch_auto">Automático</string>
     <string name="choice_switch_tv">La app del TV</string>
     <string name="choice_switch_home">dumbtv home</string>
+    <string name="choice_wake_input">Mostrar al inicio</string>
+    <string name="choice_wake_input_home">Pantalla de inicio</string>
+    <string name="choice_idle_input">Cambiar a entrada inicial tras</string>
+    <string name="choice_idle_input_off">Desactivado</string>
+    <string name="choice_idle_input_minutes">%1$s min</string>
     <string name="choice_background">Fondo</string>
     <string name="choice_background_black">Negro</string>
     <string name="choice_background_graphite">Grafito</string>
@@ -120,6 +126,8 @@
     <string name="choice_background_image">Imagen</string>
     <string name="choice_background_adaptive">Color adaptativo</string>
     <string name="choice_background_adaptive_tint">Tinte adaptativo del fondo</string>
+    <string name="choice_background_aurora">Aurora boreal</string>
+    <string name="choice_background_video">Vídeo</string>
     <string name="choice_dim">Oscurecer imagen</string>
     <string name="choice_rotate">Rotación de fondos</string>
     <string name="choice_rotate_off">Apagada</string>
@@ -133,6 +141,9 @@
     <string name="choice_tile_style">Estilo de mosaicos</string>
     <string name="choice_tile_style_original">Original</string>
     <string name="choice_tile_style_afterglow">Afterglow</string>
+    <string name="choice_tile_fill">Fondo de mosaicos</string>
+    <string name="choice_tile_fill_clear">Transparente</string>
+    <string name="choice_tile_fill_solid">Sólido</string>
     <string name="choice_chips">Estilo de botones</string>
     <string name="choice_chips_text">Texto</string>
     <string name="choice_chips_icons">Iconos</string>
@@ -145,6 +156,9 @@
     <string name="choice_library">Banner de biblioteca</string>
     <string name="choice_library_on">Visible</string>
     <string name="choice_library_off">Oculto</string>
+    <string name="choice_art">Modo arte</string>
+    <string name="choice_art_off">Desactivado</string>
+    <string name="choice_art_on">Activado</string>
     <string name="app_name">dumbtv</string>
     <string name="guard_label">dumbtv home button</string>
     <string name="choice_filter_watch">Mantener activo personalDNSfilter</string>
