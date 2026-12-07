@@ -38,3 +38,9 @@ javac -d "$HOST_DIR/main" -cp "$HOST_DIR/main:$jar" integrations/dumbtv/src/tv/d
 java -cp "$HOST_DIR/main:$jar" tv.dumbtv.home.MeterTest
 javac -d "$HOST_DIR/main" -cp "$HOST_DIR/main:$jar" integrations/dumbtv/tests/LibraryTest.java
 java -cp "$HOST_DIR/main:$jar" tv.dumbtv.home.LibraryTest
+
+# Novedades 1.13: arte y paleta aurora, sin dispositivo.
+javac -d "$HOST_DIR/main" -cp "$HOST_DIR/main:$jar" integrations/dumbtv/src/tv/dumbtv/home/ArtView.java integrations/dumbtv/tests/ArtTest.java
+java -cp "$HOST_DIR/main:$HOST_DIR/config:$jar" tv.dumbtv.home.ArtTest
+javac --release 8 -d "$HOST_DIR/main" integrations/dumbtv/src/tv/dumbtv/home/AuroraPalette.java integrations/dumbtv/tests/AuroraPaletteTest.java
+java -cp "$HOST_DIR/main" tv.dumbtv.home.AuroraPaletteTest

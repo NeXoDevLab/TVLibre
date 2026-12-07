@@ -5,6 +5,7 @@
 
     <!-- Home screen -->
     <string name="options">Optionen</string>
+    <string name="art">Kunst</string>
     <string name="settings">Einstellungen</string>
     <string name="row_apps">Apps</string>
     <string name="row_inputs">Eingänge</string>
@@ -114,6 +115,11 @@
     <string name="choice_switch_auto">Automatisch</string>
     <string name="choice_switch_tv">Die TV-App</string>
     <string name="choice_switch_home">dumbtv-Startbildschirm</string>
+    <string name="choice_wake_input">Beim Start anzeigen</string>
+    <string name="choice_wake_input_home">Startbildschirm</string>
+    <string name="choice_idle_input">Zum Start-Eingang wechseln nach</string>
+    <string name="choice_idle_input_off">Aus</string>
+    <string name="choice_idle_input_minutes">%1$s Min.</string>
     <string name="choice_background">Hintergrund</string>
     <string name="choice_background_black">Schwarz</string>
     <string name="choice_background_graphite">Graphit</string>
@@ -121,6 +127,8 @@
     <string name="choice_background_image">Bilddatei</string>
     <string name="choice_background_adaptive">Adaptiv einfarbig</string>
     <string name="choice_background_adaptive_tint">Adaptiver Farbton des Hintergrundbildes</string>
+    <string name="choice_background_aurora">Polarlicht</string>
+    <string name="choice_background_video">Videodatei</string>
     <string name="choice_dim">Bild abdunkeln</string>
     <string name="choice_rotate">Wechsel des Hintergrundbildes</string>
     <string name="choice_rotate_off">Aus</string>
@@ -134,6 +142,9 @@
     <string name="choice_tile_style">Design der App-Kachel</string>
     <string name="choice_tile_style_original">Original</string>
     <string name="choice_tile_style_afterglow">Afterglow</string>
+    <string name="choice_tile_fill">Kachelhintergrund</string>
+    <string name="choice_tile_fill_clear">Durchsichtig</string>
+    <string name="choice_tile_fill_solid">Deckend</string>
     <string name="choice_chips">Stil der Schaltflächen</string>
     <string name="choice_chips_text">Text</string>
     <string name="choice_chips_icons">Symbole</string>
@@ -146,4 +157,7 @@
     <string name="choice_library">Bibliotheksbanner</string>
     <string name="choice_library_on">Angezeigt</string>
     <string name="choice_library_off">Ausgeblendet</string>
+    <string name="choice_art">Kunstmodus</string>
+    <string name="choice_art_off">Aus</string>
+    <string name="choice_art_on">An</string>
 </resources>

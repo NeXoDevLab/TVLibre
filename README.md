@@ -112,3 +112,5 @@ La matriz detallada separa [soporte de compilación, funcionamiento y pruebas](d
 
 [Arquitectura](docs/ARQUITECTURA.md) · [Desarrollo](CONTRIBUTING.md) · [Cambios](CHANGELOG.md) ·
 [Preguntas frecuentes](docs/FAQ.md) · [Licencias](THIRD_PARTY_NOTICES.md)
+
+[Revisión de fuentes originales y mejoras de diciembre de 2026](docs/REVISION-FUENTES-2026-12.md).

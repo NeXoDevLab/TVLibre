@@ -13,3 +13,7 @@ Desde la raíz de TVLibre: `bash scripts/build-launcher.sh`. Requisitos y migrac
 `guard_label` permanece como `dumbtv home button` para que el diagnóstico del servicio
 original e integrado pueda reconocerlo; su descripción y los menús sí están traducidos.
 No añadas permiso de internet ni dependencias como parte de una traducción.
+
+## Actualización del código integrado
+
+Fuentes actualizadas a dumbtv 1.13, con arte opcional, fondos aurora/vídeo, entradas al despertar o tras inactividad y diagnóstico de Guard. La supervisión DNS sigue desactivada por defecto. El catálogo español continúa fijado a la release 1.10-es publicada; esta compilación 1.13-es requiere una release firmada con la clave de distribución antes de sustituirla.

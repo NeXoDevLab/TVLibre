@@ -8,7 +8,7 @@
 |---|---|---|
 | [dumbtv Home](https://github.com/humblemuzzu/dumbtv) | Inicio mínimo, apps, reloj, entradas y opciones; sin permiso de internet | Código español incluido, APK fijado, Guard, prueba de Home y autoinicio |
 | [Projectivy Launcher](https://github.com/spocky/miproja1) | Categorías, canales, fondos y más personalización | Guía manual; no se redistribuye su APK ni se automatiza su accesibilidad |
-| [CleanYourTV Home](https://github.com/Gathin23/cleanyourtv) | Interfaz y temas para Android TV/Google TV | Referencia externa; su documentación limita Fire TV a la limpieza |
+| [CleanYourTV Home](https://github.com/Gathin23/cleanyourtv) | Interfaz y temas para Android TV/Google TV | Referencia externa; también documenta `stock_home_redirect` en AFTKM / Fire OS 8, sin validación propia de TVLibre |
 | [FLauncher](https://gitlab.com/flauncher/flauncher) | Alternativa de código abierto para Android TV, desarrollada con Flutter | Referencia externa; Home en Fire TV no se ha validado aquí |
 | [Leanback on Fire](https://github.com/tsynik/LeanbackLauncher) | Interfaz Leanback adaptada a Fire TV | Referencia externa; revisar firmware, versión y actividad del proyecto |
 

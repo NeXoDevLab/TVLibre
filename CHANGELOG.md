@@ -1,5 +1,13 @@
 # Historial de cambios
 
+## En preparación — revisión de fuentes 2026-12-07
+
+- Fuentes de dumbtv 1.13-es: modo arte y fondos opcionales, entradas al despertar o por inactividad, mejoras de iconos y registros de Guard.
+- Traducción española y DNS opcional conservados; 12 suites Java, incluidas arte y aurora.
+- Catálogo oficial 1.13 fijado con hash; distribución española publicada 1.10-es conservada hasta una nueva release firmada.
+- Comparación documentada de las tres fuentes y corrección del alcance de CleanYourTV en Fire OS 8.
+
+
 ## 0.2.0 — 2026-11-15
 
 - dumbtv 1.10-es: Home, suspensión, arranque, Appstore, cuadrícula, iconos,
