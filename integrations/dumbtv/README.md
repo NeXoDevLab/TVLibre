@@ -2,7 +2,7 @@
 
 Código de [dumbtv](https://github.com/humblemuzzu/dumbtv), bajo MIT. Conserva su autoría,
 paquete `tv.dumbtv.home` y mecanismo de inicio. La adaptación añade recursos españoles,
-extrae textos Java a recursos y usa versión local `1.6-es` (código 8).
+extrae textos Java a recursos y usa versión local `1.13-es` (código 15).
 
 Consulta [UPSTREAM.json](UPSTREAM.json) para la revisión de origen y [LICENSE](LICENSE)
 para la licencia completa. No se incluye ninguna clave de firma ni APK precompilado en Git.
@@ -16,4 +16,4 @@ No añadas permiso de internet ni dependencias como parte de una traducción.
 
 ## Actualización del código integrado
 
-Fuentes actualizadas a dumbtv 1.13, con arte opcional, fondos aurora/vídeo, entradas al despertar o tras inactividad y diagnóstico de Guard. La supervisión DNS sigue desactivada por defecto. El catálogo español continúa fijado a la release 1.10-es publicada; esta compilación 1.13-es requiere una release firmada con la clave de distribución antes de sustituirla.
+Fuentes actualizadas a dumbtv 1.13, con arte opcional, fondos aurora/vídeo, entradas al despertar o tras inactividad y diagnóstico de Guard. La supervisión DNS sigue desactivada por defecto. El catálogo apunta al APK español 1.13-es de TVLibre 0.3.0, firmado con el certificado de distribución anterior.

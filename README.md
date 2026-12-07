@@ -22,11 +22,10 @@ específico de Fire TV. Android TV y Google TV disponen de diagnóstico ADB y un
 Incluye una CLI Python sin dependencias de pip y **dumbtv Home en español**. Puedes seguir
 la guía manual o utilizar el prompt para configurar el dispositivo con Codex.
 
-**Versión 0.2.0.** Integra dumbtv 1.10-es, reparación selectiva de componentes protegidos,
-análisis de inventarios y búsqueda de respaldos por identidad. El catálogo contiene 57
-informes externos; no amplía automáticamente los permisos de limpieza. Esta actualización
-se valida con simulación y compilación, pendiente de nuevas pruebas físicas.
-Consulta [las novedades y los comandos nuevos](docs/NOVEDADES-0.2.md).
+**Versión 0.3.0.** Integra **dumbtv 1.13-es**, con modo arte, fondos aurora y vídeo,
+entradas configurables al despertar o por inactividad y registros de diagnóstico de Home.
+El APK español conserva el certificado de distribución de las versiones anteriores.
+Consulta [las novedades](docs/REVISION-FUENTES-2026-12.md) y la [guía de actualización](docs/LAUNCHERS.md).
 
 ## Elige tu camino
 
@@ -95,14 +94,14 @@ La limpieza no instala ni cambia el launcher automáticamente.
 
 ## Compatibilidad resumida
 
-| Dispositivo / plataforma | TVLibre 0.2 |
+| Dispositivo / plataforma | TVLibre 0.3 |
 |---|---|
 | Fire TV Stick 3.ª gen **AFTSSS**, Android 9 / SDK 28 | Modelo de referencia; lista y launcher probados. Motor nuevo: simulación y diagnóstico real. |
 | Otros Fire TV con SDK 25, 28, 29 o 30 | Diagnóstico; prueba de limpieza solo con `--experimental`. Activación Home propia a partir de SDK 28. |
 | Fire TV antiguo con SDK 22 / Fire OS 5 | Solo diagnóstico; launcher integrado incompatible. |
 | Fire OS 14/16, otros SDK | Solo diagnóstico; sin perfiles validados. |
 | Fire TV con **Vega OS** | No compatible: no es Android. El nombre comercial Fire TV no basta. |
-| Android TV / Google TV / Chromecast con Google TV / Google TV Streamer | Diagnóstico si ADB está autorizado; guía e integraciones externas. Sin perfil propio de limpieza en 0.1. |
+| Android TV / Google TV / Chromecast con Google TV / Google TV Streamer | Diagnóstico si ADB está autorizado; guía e integraciones externas. Sin perfil propio de limpieza. |
 | Chromecast clásico, Ultra o Audio | Sin integración Android ADB/launcher en este proyecto. |
 | Samsung Tizen, LG webOS, Roku, VIDAA | No compatible con estos scripts Android. |
 

@@ -18,7 +18,7 @@
 | Demora al volver al inicio | Comprueba `alarm_manager_constants`; la activación registra `min_futurity=0`. Un cambio posterior necesita una sesión nueva. |
 | Restauración con conflictos | Se conservan los valores que cambiaron después. Revisa el diario y deshaz sesiones posteriores primero. |
 | El APK compila con otro hash | Otra firma o metadatos de compilación pueden cambiarlo. El catálogo verifica la release fijada; no ignores su hash para instalar un archivo distinto. |
-| Menú del launcher en inglés | Comprueba el idioma del dispositivo y la versión 1.6-es. Las apps externas no se traducen desde el launcher. |
+| Menú del launcher en inglés | Comprueba el idioma del dispositivo y la versión 1.13-es. Las apps externas no se traducen desde el launcher. |
 
 ## Informar de un fallo
 

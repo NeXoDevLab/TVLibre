@@ -19,7 +19,7 @@ Base de TVLibre: `bf3dc12` (0.2.0). La comparación usa revisiones fijadas, no p
 
 La fusión conserva los recursos españoles y `filter_watch=off`. No inicia una VPN por instalar el launcher. Se conservan las licencias y las atribuciones MIT.
 
-**Fuentes y binarios se distinguen:** el código integrado pasa a 1.13-es; el APK español del catálogo sigue siendo el 1.10-es publicado y verificado. La compilación de comprobación utiliza una clave temporal, no se distribuye como actualización. Publicar 1.13-es exige la clave original, comprobar su certificado y fijar el nuevo hash junto a su release. El APK oficial 1.13 sí se referencia con el hash publicado por su autor.
+El APK español 1.13-es de TVLibre 0.3.0 conserva el certificado de 1.10-es. El catálogo fija el SHA-256 de cada edición. Para el APK oficial 1.13 se usa el hash publicado por su autor.
 
 Fuente: [comparación completa de dumbtv](https://github.com/humblemuzzu/dumbtv/compare/b35f3ade7b92d03357ce191844525b3448e57285...c958e1b78bdc64441fd2d5e14a5954e1b909818d), [release 1.13](https://github.com/humblemuzzu/dumbtv/releases/tag/launcher-v1.13).
 
@@ -45,4 +45,4 @@ Fuente: [guía original](https://gist.github.com/JLCareglio/881ab7feaa8013f838be
 
 ## Validación
 
-Compilación Android y verificación de firma temporal; 37 pruebas Python; 12 suites Java; comprobación de perfiles, enlaces, traducciones y sintaxis. No se conectó ni modificó ningún televisor. Home físico, despertar y reproducción en hardware quedan pendientes para esta versión del launcher.
+Compilación Android y verificación de firma de distribución; 37 pruebas Python; 12 suites Java; comprobación de perfiles, enlaces, traducciones y sintaxis. No se conectó ni modificó ningún televisor. Home físico, despertar y reproducción en hardware quedan pendientes para esta versión del launcher.
