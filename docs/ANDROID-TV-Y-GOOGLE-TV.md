@@ -3,11 +3,11 @@
 [Índice](../README.md) · [Compatibilidad](COMPATIBILIDAD.md) · [Launchers](LAUNCHERS.md)
 
 En Android TV y Google TV puedes utilizar el diagnóstico ADB y las integraciones de esta
-guía. Los perfiles de limpieza incluidos en TVLibre 0.1 son específicos de Fire TV.
+guía. Los perfiles de limpieza incluidos en TVLibre son específicos de Fire TV.
 
 ## Identificar el dispositivo
 
-| Equipo | Recorrido en TVLibre 0.1 |
+| Equipo | Recorrido en TVLibre |
 |---|---|
 | Televisor o TV Box con Android TV | Diagnóstico ADB y proyectos específicos según modelo |
 | Televisor o reproductor con Google TV | Diagnóstico ADB y proyectos específicos según modelo |
@@ -55,6 +55,13 @@ lista válida de Android TV o Google TV.
   como sustituto universal de Home para cualquier televisor.
 
 Sigue las instrucciones y la recuperación de cada herramienta para tu modelo.
+
+## Si el televisor desaparece de Google Cast
+
+Comprueba si se actualizó Servicios de Google Play el mismo día que dejó de funcionar Cast.
+CleanYourTV documentó un Philips 65OLED718/12 en el que una versión beta sin el módulo
+Cast para TV impedía el descubrimiento. El informe indica cómo se aisló esa causa y qué
+firmware se probó. [Informe de CleanYourTV](https://github.com/Gathin23/cleanyourtv/pull/5042).
 
 ## Comprobar un nuevo modelo
 

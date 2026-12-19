@@ -15,7 +15,8 @@ comercial como única prueba: generaciones, regiones y revisiones pueden llevar 
 | Amazon SDK 28, otros modelos | Sí | Solo `--experimental` | Solo prueba explícita; depende del firmware |
 | Amazon SDK 29/30 | Sí | Solo `--experimental` | Guard experimental; puede ser rechazado |
 | Amazon SDK 22, Fire OS 5 | Si ADB responde | Bloqueada | APK integrado requiere SDK 25 mínimo |
-| SDK 31 o superior | Si ADB responde | Bloqueada en 0.2 | Sin ruta validada en TVLibre |
+| Amazon Fire OS 14 (SDK 31–34) y Fire OS 16 (SDK 35–36) | Si ADB responde | Bloqueada | Sin ruta validada en TVLibre |
+| Otros SDK de Amazon | Si ADB responde | Bloqueada | Sin ruta validada en TVLibre |
 | Android TV / Google TV | Si ADB responde | Bloqueada | Referencias externas, sin automatización propia |
 | Chromecast con Google TV / Google TV Streamer | Si ADB responde | Sin perfil propio | Guía específica e integraciones externas |
 | Chromecast clásico, Ultra o Audio | Sin ruta compatible aquí | No | No se instala un launcher Android con este proyecto |
@@ -23,8 +24,9 @@ comercial como única prueba: generaciones, regiones y revisiones pueden llevar 
 
 Según la [documentación oficial de Amazon](https://developer.amazon.com/docs/fire-tv/fire-os-overview.html),
 Fire OS 5 se basa en Android 5.1/SDK 22; Fire OS 6 en Android 7.1/25; Fire OS 7 en Android 9/28;
-y Fire OS 8 incluye Android 10/29 y Android 11/30. Hay versiones posteriores y productos con
-Vega OS. Revisa la tabla oficial para identificar cada modelo.
+y Fire OS 8 incluye Android 10/29 y Android 11/30. Fire OS 14 abarca Android 12–14 y
+Fire OS 16 abarca Android 15–16. Hay productos con Vega OS. Revisa la tabla oficial
+para identificar cada modelo.
 
 ## La referencia comprobada
 
@@ -64,7 +66,8 @@ Un nuevo modelo no se marca probado porque únicamente instale un APK.
 
 ## Actualización 0.2
 
-El catálogo `integrations/devices.json` contiene 57 informes de dumbtv con fuente y revisión.
+La versión 0.2 incorporó un catálogo de 57 entradas externas. El catálogo actual contiene
+72 fichas de dispositivos de la revisión de dumbtv 1.14, cada una con su fuente y firmware.
 El comando `devices` los muestra como evidencia externa, sin ampliar los modelos autorizados
 por el motor. Los informes AFTSSS incluyen PS7712.5370N y PS7717.5746N con dumbtv 1.9;
 no se confunden con ensayos de TVLibre 0.2.
