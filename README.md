@@ -26,6 +26,7 @@ la guía manual o utilizar el prompt para configurar el dispositivo con Codex.
 entradas configurables al despertar o por inactividad y registros de diagnóstico de Home.
 El APK español conserva el certificado de distribución de las versiones anteriores.
 Consulta [las novedades](docs/REVISION-FUENTES-2026-12.md) y la [guía de actualización](docs/LAUNCHERS.md).
+Las fuentes de desarrollo integran dumbtv 1.14-es. El APK español de la release 0.3.0 es 1.13-es.
 
 ## Elige tu camino
 

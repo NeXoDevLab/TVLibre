@@ -1,19 +1,10 @@
 {
-  "reviewed_at": "2026-11-15",
+  "reviewed_at": "2026-12-19",
   "automatic_support_expansion": false,
   "devices": [
     {
-      "id": "_template",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/_template.yaml",
-      "evidence": "informe externo; no probado por TVLibre",
-      "title": "Brand Model (Google TV, Android 14)",
-      "platform": "androidtv",
-      "status": "untested",
-      "tested_on": ""
-    },
-    {
       "id": "androidtv-andersson-shandao",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-andersson-shandao.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-andersson-shandao.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Andersson Android TV (Vestel, MediaTek m7632)",
       "platform": "androidtv",
@@ -22,7 +13,7 @@
     },
     {
       "id": "androidtv-benq-gp01",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-benq-gp01.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-benq-gp01.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "BenQ GP520 projector (BenQGP01, Google TV, Android 11)",
       "platform": "androidtv",
@@ -31,7 +22,7 @@
     },
     {
       "id": "androidtv-changhong-ai-pont",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-changhong-ai-pont.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-changhong-ai-pont.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Changhong AI PONT (Google TV, Android 14)",
       "platform": "androidtv",
@@ -40,7 +31,7 @@
     },
     {
       "id": "androidtv-google-chromecast-4k",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-google-chromecast-4k.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-google-chromecast-4k.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Chromecast with Google TV 4K (Google TV, Android 14)",
       "platform": "androidtv",
@@ -48,8 +39,17 @@
       "tested_on": "UTTC.250917.004.14193937"
     },
     {
+      "id": "androidtv-hisense-65h6510g",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-hisense-65h6510g.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Hisense 65H6510G",
+      "platform": "androidtv",
+      "status": "partial",
+      "tested_on": "PTT1.181214.002"
+    },
+    {
       "id": "androidtv-hisense-65u8qg",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-hisense-65u8qg.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-hisense-65u8qg.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Hisense 65U8QG (Google TV, Android 14)",
       "platform": "androidtv",
@@ -58,7 +58,7 @@
     },
     {
       "id": "androidtv-hisense-smarttv-4k-ffm",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-hisense-smarttv-4k-ffm.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-hisense-smarttv-4k-ffm.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Hisense SmartTV 4K FFM (Google TV, Android 11)",
       "platform": "androidtv",
@@ -67,7 +67,7 @@
     },
     {
       "id": "androidtv-oneplus-y-series",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-oneplus-y-series.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-oneplus-y-series.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "OnePlus TV Y Series (Skyworth, Android TV 11)",
       "platform": "androidtv",
@@ -76,7 +76,7 @@
     },
     {
       "id": "androidtv-onn-streaming-device-4k-pro",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-onn-streaming-device-4k-pro.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-onn-streaming-device-4k-pro.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "onn. Streaming Device 4K Pro (Google TV, Android 14)",
       "platform": "androidtv",
@@ -85,7 +85,7 @@
     },
     {
       "id": "androidtv-philips-24na-4k",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-philips-24na-4k.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-philips-24na-4k.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Philips 24NA 4K Google TV (Skyworth, Android 14)",
       "platform": "androidtv",
@@ -94,7 +94,7 @@
     },
     {
       "id": "androidtv-philips-ta6-lt",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-philips-ta6-lt.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-philips-ta6-lt.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Philips Google TV TA6 LT (TPV)",
       "platform": "androidtv",
@@ -103,7 +103,7 @@
     },
     {
       "id": "androidtv-philips-tpm191e",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-philips-tpm191e.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-philips-tpm191e.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Philips TPM191E Android TV (Android 12)",
       "platform": "androidtv",
@@ -111,8 +111,17 @@
       "tested_on": "Philips/PH9M_EA_5599/PH9M_EA_5599:12/STT2.230526.001/4215:user/release-keys"
     },
     {
+      "id": "androidtv-sony-kd-50x85ju",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-sony-kd-50x85ju.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Sony BRAVIA KD-50X85JU (Google TV, Android 12)",
+      "platform": "androidtv",
+      "status": "partial",
+      "tested_on": "BRAVIA_VH2_EU-user 12 STT2.230505.001.S136"
+    },
+    {
       "id": "androidtv-tcl-g08",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-tcl-g08.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-tcl-g08.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "TCL Smart TV Pro G08 (Google TV, Android 14)",
       "platform": "androidtv",
@@ -121,7 +130,7 @@
     },
     {
       "id": "androidtv-xiaomi-mi-tv-stick",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-xiaomi-mi-tv-stick.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-xiaomi-mi-tv-stick.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Xiaomi Mi TV Stick (MiTV-AESP0, Android TV 9)",
       "platform": "androidtv",
@@ -130,7 +139,7 @@
     },
     {
       "id": "androidtv-xiaomi-mitv-mssp3",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/androidtv-xiaomi-mitv-mssp3.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/androidtv-xiaomi-mitv-mssp3.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Xiaomi Mi TV (MiTV-MSSP3, Android TV 9)",
       "platform": "androidtv",
@@ -139,7 +148,7 @@
     },
     {
       "id": "fireos-amazon-aftalmo",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftalmo.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftalmo.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon AFTALMO",
       "platform": "fireos",
@@ -148,7 +157,7 @@
     },
     {
       "id": "fireos-amazon-aftgazl",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftgazl.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftgazl.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Cube, 3rd gen (AFTGAZL)",
       "platform": "fireos",
@@ -157,7 +166,7 @@
     },
     {
       "id": "fireos-amazon-afthy7abba",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-afthy7abba.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-afthy7abba.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Fire TV smart TV (AFTHY7ABBA)",
       "platform": "fireos",
@@ -166,7 +175,7 @@
     },
     {
       "id": "fireos-amazon-aftka-ps7697",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftka-ps7697.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftka-ps7697.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Stick 4K Max, 1st gen (AFTKA), Fire OS 7.6.9.7",
       "platform": "fireos",
@@ -175,7 +184,7 @@
     },
     {
       "id": "fireos-amazon-aftka-ps7713",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftka-ps7713.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftka-ps7713.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Stick 4K Max, 1st gen (AFTKA), Fire OS 7.7.1.3",
       "platform": "fireos",
@@ -183,17 +192,17 @@
       "tested_on": "PS7713.5443N"
     },
     {
-      "id": "fireos-amazon-aftkm-rs8185",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftkm-rs8185.yaml",
+      "id": "fireos-amazon-aftkade001",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftkade001.yaml",
       "evidence": "informe externo; no probado por TVLibre",
-      "title": "Amazon Fire TV Stick 4K, 2nd gen (AFTKM)",
+      "title": "Amazon Fire TV Omni QLED (AFTKADE001)",
       "platform": "fireos",
-      "status": "tested",
-      "tested_on": "RS8185.3898N"
+      "status": "untested",
+      "tested_on": "PS7717.5746N"
     },
     {
       "id": "fireos-amazon-aftkm",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftkm.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftkm.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Stick 4K, 2nd gen (AFTKM)",
       "platform": "fireos",
@@ -201,17 +210,35 @@
       "tested_on": "RS8182.3811N"
     },
     {
+      "id": "fireos-amazon-aftkm-rs8185",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftkm-rs8185.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Amazon Fire TV Stick 4K, 2nd gen (AFTKM)",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "RS8185.3898N"
+    },
+    {
       "id": "fireos-amazon-aftkrt",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftkrt.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftkrt.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Stick 4K Max, 2nd gen (AFTKRT)",
       "platform": "fireos",
       "status": "tested",
-      "tested_on": "RS8182.3811N (first unit, partial); RS8185.3891N (second unit, full pass); RS8185.3891N (third unit, full pass with dumbtv home); RS8185.3891N (fourth unit, full pass with dumbtv home 1.6)"
+      "tested_on": "RS8182.3811N (first unit, partial); RS8185.3891N (second unit, full pass); RS8185.3891N (third unit, full pass with dumbtv home); RS8185.3891N (fourth unit, full pass with dumbtv home 1.6); RS8185.3898N (fifth unit, full pass); RS8185.3898N (sixth unit, full pass with always_on_vpn_app removed)"
+    },
+    {
+      "id": "fireos-amazon-aftkrt-rs8160",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftkrt-rs8160.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Amazon AFTKRT",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "RS8160.3380N"
     },
     {
       "id": "fireos-amazon-aftma08c15",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftma08c15.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftma08c15.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Stick 4K Plus (AFTMA08C15)",
       "platform": "fireos",
@@ -219,8 +246,17 @@
       "tested_on": "RS8185.3891N"
     },
     {
+      "id": "fireos-amazon-aftma08c15-rs8186",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftma08c15-rs8186.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Amazon AFTMA08C15",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "RS8186.3977N"
+    },
+    {
       "id": "fireos-amazon-aftmm",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftmm.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftmm.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Stick 4K, 1st gen (AFTMM)",
       "platform": "fireos",
@@ -228,8 +264,17 @@
       "tested_on": "Fire TV Stick 4K 1st gen (mantis), Fire OS 6.7.1.1: debloat, lockdown, DNS filter and the Keeper launcher; verify.sh exited 0; HOME lands on dumbtv in under 0.3 s with a real remote; boot takes ~45–50 s (BOOT_COMPLETED)"
     },
     {
+      "id": "fireos-amazon-aftmm-ns6711",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftmm-ns6711.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Amazon Fire TV Stick 4K, 1st gen (AFTMM), NS6711",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "NS6711"
+    },
+    {
       "id": "fireos-amazon-aftn",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftn.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftn.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV, 3rd gen (AFTN Pendant)",
       "platform": "fireos",
@@ -238,7 +283,7 @@
     },
     {
       "id": "fireos-amazon-aftna1322d",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftna1322d.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftna1322d.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon AFTNA1322D",
       "platform": "fireos",
@@ -247,7 +292,7 @@
     },
     {
       "id": "fireos-amazon-aftna67200",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftna67200.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftna67200.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV 4-Series television (AFTNA67200), Fire OS 8.1.8.5",
       "platform": "fireos",
@@ -256,7 +301,7 @@
     },
     {
       "id": "fireos-amazon-aftolcbc82",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftolcbc82.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftolcbc82.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Fire TV Edition television (AFTOLCBC82)",
       "platform": "fireos",
@@ -265,7 +310,7 @@
     },
     {
       "id": "fireos-amazon-aftomna003",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftomna003.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftomna003.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Ember 55 (Fire TV Omni Mini-LED), Fire OS 8.0",
       "platform": "fireos",
@@ -273,17 +318,8 @@
       "tested_on": "RS8185.3885N"
     },
     {
-      "id": "fireos-amazon-aftr-ps7699",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftr-ps7699.yaml",
-      "evidence": "informe externo; no probado por TVLibre",
-      "title": "Amazon Fire TV Cube, 2nd gen (AFTR)",
-      "platform": "fireos",
-      "status": "partial",
-      "tested_on": "PS7699.4896N"
-    },
-    {
       "id": "fireos-amazon-aftr",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftr.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftr.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Cube, 2nd gen (AFTR)",
       "platform": "fireos",
@@ -291,8 +327,17 @@
       "tested_on": "PS7713.5443N"
     },
     {
+      "id": "fireos-amazon-aftr-ps7699",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftr-ps7699.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Amazon Fire TV Cube, 2nd gen (AFTR)",
+      "platform": "fireos",
+      "status": "partial",
+      "tested_on": "PS7699.4896N"
+    },
+    {
       "id": "fireos-amazon-aftss",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftss.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftss.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Stick HD, 2024 and Fire TV Stick Lite, 2020 (AFTSS), Fire OS 7.7.1.7",
       "platform": "fireos",
@@ -300,8 +345,17 @@
       "tested_on": "PS7717.5741N"
     },
     {
+      "id": "fireos-amazon-aftss-ps7717",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftss-ps7717.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Amazon Fire TV Stick HD, 2024 (AFTSS), PS7717.5746N",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "PS7717.5746N"
+    },
+    {
       "id": "fireos-amazon-aftsss",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftsss.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftsss.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV Stick, 3rd gen (AFTSSS)",
       "platform": "fireos",
@@ -309,8 +363,17 @@
       "tested_on": "PS7717.5741N (first unit, partial); PS7712.5370N (second unit, full pass with dumbtv home 1.9); PS7717.5746N (third unit, full pass with dumbtv home 1.9)"
     },
     {
+      "id": "fireos-amazon-aftsss-ps7718",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftsss-ps7718.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Amazon Fire TV Stick, 3rd gen (AFTSSS), Fire OS 7.7.1.8",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "PS7718.5828N"
+    },
+    {
       "id": "fireos-amazon-aftti43",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-amazon-aftti43.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-amazon-aftti43.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Amazon Fire TV 4-Series (2021), 43-inch (AFTTI43)",
       "platform": "fireos",
@@ -319,7 +382,7 @@
     },
     {
       "id": "fireos-bush-aftsh3f7ef",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-bush-aftsh3f7ef.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-bush-aftsh3f7ef.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Bush 43USF26 4K Freely Fire TV Edition (AFTSH3F7EF)",
       "platform": "fireos",
@@ -328,7 +391,7 @@
     },
     {
       "id": "fireos-grundig-afteu014",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-grundig-afteu014.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-grundig-afteu014.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Grundig 50 UHD AGA Fire TV Edition (AFTEU014), Fire OS 7.6.8.5",
       "platform": "fireos",
@@ -337,16 +400,25 @@
     },
     {
       "id": "fireos-hisense-aftcibfbd1",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-hisense-aftcibfbd1.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-hisense-aftcibfbd1.yaml",
       "evidence": "informe externo; no probado por TVLibre",
-      "title": "Hisense 65U65SFC Pro Fire TV Edition (AFTCIBFBD1)",
+      "title": "Hisense 65U65SFC, 75U65SFC Pro Fire TV Edition (AFTCIBFBD1)",
       "platform": "fireos",
       "status": "tested",
-      "tested_on": "Fire OS 8.1.8.0, RS8180.3749N (Android 11, SDK 30)"
+      "tested_on": "Fire OS 8.1.8.0, RS8180.3749N (two units); Fire OS 8.1.8.5 (third unit)"
+    },
+    {
+      "id": "fireos-hisense-aftcibfbd1-rs8180",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-hisense-aftcibfbd1-rs8180.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Hisense AFTCIBFBD1",
+      "platform": "fireos",
+      "status": "untested",
+      "tested_on": "RS8180.3749N"
     },
     {
       "id": "fireos-hisense-aftcu9343b",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-hisense-aftcu9343b.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-hisense-aftcu9343b.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Hisense 55QD75SFC Fire TV (AFTCU9343B), Fire OS 14",
       "platform": "fireos",
@@ -354,8 +426,17 @@
       "tested_on": "Fire OS 14, SL14SHIP1015/168N (Android 14, SDK 34)"
     },
     {
+      "id": "fireos-hisense-aftha001",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-hisense-aftha001.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Hisense 58U6HF Fire TV (AFTHA001)",
+      "platform": "fireos",
+      "status": "partial",
+      "tested_on": "Fire OS 7.7.1.7, PS7717.5741N (Android 9, SDK 28)"
+    },
+    {
       "id": "fireos-hisense-aftha001-ps7715",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-hisense-aftha001-ps7715.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-hisense-aftha001-ps7715.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Hisense 58U6HF Fire TV (AFTHA001), PS7715.5585N",
       "platform": "fireos",
@@ -364,7 +445,7 @@
     },
     {
       "id": "fireos-hisense-aftha001-ps7717",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-hisense-aftha001-ps7717.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-hisense-aftha001-ps7717.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Hisense Fire TV (AFTHA001), PS7717.5746N",
       "platform": "fireos",
@@ -372,17 +453,8 @@
       "tested_on": "PS7717.5746N"
     },
     {
-      "id": "fireos-hisense-aftha001",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-hisense-aftha001.yaml",
-      "evidence": "informe externo; no probado por TVLibre",
-      "title": "Hisense 58U6HF Fire TV (AFTHA001)",
-      "platform": "fireos",
-      "status": "partial",
-      "tested_on": "Fire OS 7.7.1.7, PS7717.5741N (Android 9, SDK 28)"
-    },
-    {
       "id": "fireos-hisense-aftha004",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-hisense-aftha004.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-hisense-aftha004.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Hisense 55QD65NF Fire TV Edition (AFTHA004)",
       "platform": "fireos",
@@ -391,16 +463,25 @@
     },
     {
       "id": "fireos-insignia-aftdct31",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-insignia-aftdct31.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-insignia-aftdct31.yaml",
       "evidence": "informe externo; no probado por TVLibre",
-      "title": "Insignia Fire TV (AFTDCT31): 50\\\" F30 and 65\\\" DF710",
+      "title": "Insignia Fire TV (AFTDCT31): 50\" and 58\" F30, 65\" DF710",
       "platform": "fireos",
       "status": "tested",
-      "tested_on": "PS7717.5741N (50 inch); also PS7715.5585N, Fire OS 7.7.1.5, on a 65 inch set"
+      "tested_on": "PS7717.5741N (50 inch); also PS7715.5585N, Fire OS 7.7.1.5, on a 65 inch set; PS7717.5746N on a 58 inch set; PS7685.4487N, Fire OS 7.6.8.5"
+    },
+    {
+      "id": "fireos-insignia-aftdct31-ps7704",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-insignia-aftdct31-ps7704.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Insignia Fire TV (AFTDCT31), PS7704.5024N",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "PS7704.5024N"
     },
     {
       "id": "fireos-insignia-afteamr311",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-insignia-afteamr311.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-insignia-afteamr311.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Insignia Fire TV Edition TV (AFTEAMR311)",
       "platform": "fireos",
@@ -409,16 +490,16 @@
     },
     {
       "id": "fireos-insignia-afthy7abba",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-insignia-afthy7abba.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-insignia-afthy7abba.yaml",
       "evidence": "informe externo; no probado por TVLibre",
-      "title": "Insignia 50\\\" F50 Fire TV (NS-50F502NA26, AFTHY7ABBA)",
+      "title": "Insignia 50\" and 55\" F50 Fire TV (AFTHY7ABBA)",
       "platform": "fireos",
-      "status": "partial",
-      "tested_on": "RS8185.3885N"
+      "status": "tested",
+      "tested_on": "RS8185.3885N (two units)"
     },
     {
       "id": "fireos-insignia-aftjmst12",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-insignia-aftjmst12.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-insignia-aftjmst12.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Insignia AFTJMST12",
       "platform": "fireos",
@@ -426,17 +507,35 @@
       "tested_on": "NS6711"
     },
     {
-      "id": "fireos-onida-aftgro001",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-onida-aftgro001.yaml",
+      "id": "fireos-insignia-aftmd002",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-insignia-aftmd002.yaml",
       "evidence": "informe externo; no probado por TVLibre",
-      "title": "Onida 43\\\" Fire TV Edition TV (AFTGRO001)",
+      "title": "Insignia AFTMD002",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "PS7718.5826N.0036609376768"
+    },
+    {
+      "id": "fireos-jvc-aftso001",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-jvc-aftso001.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "JVC LT-55CF890 Fire TV Edition, UK (AFTSO001)",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "PS7717.5744N"
+    },
+    {
+      "id": "fireos-onida-aftgro001",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-onida-aftgro001.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Onida 43\" Fire TV Edition TV (AFTGRO001)",
       "platform": "fireos",
       "status": "tested",
       "tested_on": "Fire TV Edition television, Fire OS 7.7.1.x"
     },
     {
       "id": "fireos-onida-aftle",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-onida-aftle.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-onida-aftle.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Onida Fire TV Edition (AFTLE)",
       "platform": "fireos",
@@ -444,8 +543,26 @@
       "tested_on": "NS6711 (Fire OS 6, SDK 25)"
     },
     {
+      "id": "fireos-panasonic-aftlas01",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-panasonic-aftlas01.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Panasonic W95 Fire TV (AFTLAS01)",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "Fire OS 8.1.8.0 (RS8180/3742)"
+    },
+    {
+      "id": "fireos-panasonic-tx-55z80aez",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-panasonic-tx-55z80aez.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Panasonic Z80A Fire TV built-in (TX-55Z80AEZ): ADB cannot be reached on 8.1.8.5",
+      "platform": "fireos",
+      "status": "untested",
+      "tested_on": "Fire OS 8.1.8.5 (RS8185/3887), and the 8.1.8.5 build before it"
+    },
+    {
       "id": "fireos-redmi-aftmv00",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-redmi-aftmv00.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-redmi-aftmv00.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Redmi Smart Fire TV 32 (AFTMV00)",
       "platform": "fireos",
@@ -454,7 +571,7 @@
     },
     {
       "id": "fireos-tcl-aftche92d8",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-tcl-aftche92d8.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-tcl-aftche92d8.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "TCL 65M8LF Fire TV (AFTCHE92D8)",
       "platform": "fireos",
@@ -463,7 +580,7 @@
     },
     {
       "id": "fireos-tcl-aftdec012e",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-tcl-aftdec012e.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-tcl-aftdec012e.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "TCL 75Q691F Fire TV (AFTDEC012E)",
       "platform": "fireos",
@@ -472,7 +589,7 @@
     },
     {
       "id": "fireos-tcl-aftma475b1",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-tcl-aftma475b1.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-tcl-aftma475b1.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "TCL 55PF650 Fire TV (AFTMA475B1)",
       "platform": "fireos",
@@ -480,8 +597,17 @@
       "tested_on": "Fire OS 8.1.8.5, RS8185.3885N"
     },
     {
+      "id": "fireos-tcl-aftma475b1-rs8185",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-tcl-aftma475b1-rs8185.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "TCL 50PF650K Freely Fire TV (AFTMA475B1), Fire OS 8.1.8.5",
+      "platform": "fireos",
+      "status": "partial",
+      "tested_on": "Fire OS 8.1.8.5, RS8185.3885N (Android 11, SDK 30)"
+    },
+    {
       "id": "fireos-tcl-aftshn02",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-tcl-aftshn02.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-tcl-aftshn02.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "TCL AFTSHN02",
       "platform": "fireos",
@@ -489,8 +615,17 @@
       "tested_on": "PS7717.5741N.0036408028416"
     },
     {
+      "id": "fireos-toshiba-aftha004",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-toshiba-aftha004.yaml",
+      "evidence": "informe externo; no probado por TVLibre",
+      "title": "Toshiba Fire TV Edition (AFTHA004)",
+      "platform": "fireos",
+      "status": "tested",
+      "tested_on": "PS7717.5746N"
+    },
+    {
       "id": "fireos-toshiba-aftkmst12",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-toshiba-aftkmst12.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-toshiba-aftkmst12.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Toshiba 4K Fire TV Edition TV (AFTKMST12)",
       "platform": "fireos",
@@ -499,7 +634,7 @@
     },
     {
       "id": "fireos-xiaomi-aftanna0",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-xiaomi-aftanna0.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-xiaomi-aftanna0.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Xiaomi L55M7-FVEU Fire TV (AFTANNA0)",
       "platform": "fireos",
@@ -508,7 +643,7 @@
     },
     {
       "id": "fireos-xiaomi-aftbr92d74",
-      "source": "https://github.com/humblemuzzu/dumbtv/blob/b35f3ade7b92d03357ce191844525b3448e57285/catalog/devices/fireos-xiaomi-aftbr92d74.yaml",
+      "source": "https://github.com/humblemuzzu/dumbtv/blob/3cb8e251ce00c5bdaed94c1326499ddf261dcd5a/catalog/devices/fireos-xiaomi-aftbr92d74.yaml",
       "evidence": "informe externo; no probado por TVLibre",
       "title": "Xiaomi TV F Pro 75 Fire TV (AFTBR92D74)",
       "platform": "fireos",

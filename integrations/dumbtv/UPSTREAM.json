@@ -1,11 +1,11 @@
 {
   "project": "dumbtv",
   "url": "https://github.com/humblemuzzu/dumbtv",
-  "commit": "c958e1b78bdc64441fd2d5e14a5954e1b909818d",
-  "version": "1.13",
-  "local_version": "1.13-es",
+  "commit": "3cb8e251ce00c5bdaed94c1326499ddf261dcd5a",
+  "version": "1.14",
+  "local_version": "1.14-es",
   "changes": [
-    "Integración de dumbtv 1.13; versión local 1.13-es, código 15",
+    "Integración de dumbtv 1.14; versión local 1.14-es, código 16",
     "Español de upstream y supervisión DNS opcional conservados; filter_watch=off por defecto",
     "Modo arte y selección de entrada por inactividad opcionales; sin permisos nuevos de internet"
   ],

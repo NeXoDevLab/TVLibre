@@ -18,6 +18,10 @@ Elige un solo controlador de Home; no superpongas servicios de dos launchers.
 
 ## dumbtv en español, paso a paso
 
+La descarga `dumbtv-es` instala la edición española 1.13-es publicada por TVLibre.
+El catálogo también incluye dumbtv oficial 1.14, con el certificado de su autor.
+Una instalación existente de la edición española debe actualizarse con el APK de TVLibre.
+
 ### 1. Descargar un APK verificado
 
 Desde la raíz del proyecto:
