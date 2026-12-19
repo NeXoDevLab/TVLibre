@@ -18,7 +18,7 @@ Elige un solo controlador de Home; no superpongas servicios de dos launchers.
 
 ## dumbtv en español, paso a paso
 
-La descarga `dumbtv-es` instala la edición española 1.13-es publicada por TVLibre.
+La descarga `dumbtv-es` instala la edición española 1.14-es publicada por TVLibre.
 El catálogo también incluye dumbtv oficial 1.14, con el certificado de su autor.
 Una instalación existente de la edición española debe actualizarse con el APK de TVLibre.
 
@@ -28,17 +28,17 @@ Desde la raíz del proyecto:
 
 ```bash
 python3 tvlibre.py launcher list
-python3 tvlibre.py launcher download --id dumbtv-es --out dist/dumbtv-home-1.13-es.apk
+python3 tvlibre.py launcher download --id dumbtv-es --out dist/dumbtv-home-1.14-es.apk
 ```
 
 La URL y SHA-256 están fijados en [`integrations/launchers.json`](../integrations/launchers.json).
 Si la release todavía no estuviera disponible, compila desde el código incluido o espera a
 que se publique; no sustituyas el enlace por una descarga de procedencia desconocida.
 
-El SHA-256 de dumbtv 1.13-es en TVLibre 0.3.0 es:
+El SHA-256 de dumbtv 1.14-es en TVLibre 0.4.0 es:
 
 ```text
-9f9dd5ad3e2ec52655fe55d4ec51219f602592c7b588b7e2339fc0dccdee10e9
+87921b3b90541ececa1c01c4d29bc4ce197be8db5fc188883b04d1ae598d52ce
 ```
 
 La verificación prueba que recibiste el archivo esperado. La confianza en ese archivo sigue
@@ -47,11 +47,11 @@ dependiendo del proyecto y de la firma; el hash no convierte una descarga en una
 ### 2. Instalar sin activar Home todavía
 
 ```bash
-python3 tvlibre.py --serial 192.0.2.10:5555 launcher install --apk dist/dumbtv-home-1.13-es.apk --sha256 9f9dd5ad3e2ec52655fe55d4ec51219f602592c7b588b7e2339fc0dccdee10e9 --yes
+python3 tvlibre.py --serial 192.0.2.10:5555 launcher install --apk dist/dumbtv-home-1.14-es.apk --sha256 87921b3b90541ececa1c01c4d29bc4ce197be8db5fc188883b04d1ae598d52ce --yes
 ```
 
 Se usa `adb install -r` y se guarda una copia del APK previo si existía. La edición
-1.13-es conserva el certificado de las ediciones españolas anteriores de TVLibre, por lo
+1.14-es conserva el certificado de las ediciones españolas anteriores de TVLibre, por lo
 que se puede actualizar sobre ellas manteniendo sus datos. **No se desinstala
 automáticamente** una versión con otra firma. Si Android rechaza la actualización por firma,
 consulta la migración al final de esta página. Este registro de instalación es distinto del

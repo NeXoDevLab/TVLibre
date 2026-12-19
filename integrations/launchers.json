@@ -5,9 +5,9 @@
     "mode": "integrado",
     "package": "tv.dumbtv.home",
     "source": "https://github.com/humblemuzzu/dumbtv",
-    "version": "1.13-es",
-    "apk_url": "https://github.com/NeXoDevLab/TVLibre/releases/download/v0.3.0/dumbtv-home-1.13-es.apk",
-    "sha256": "9f9dd5ad3e2ec52655fe55d4ec51219f602592c7b588b7e2339fc0dccdee10e9",
+    "version": "1.14-es",
+    "apk_url": "https://github.com/NeXoDevLab/TVLibre/releases/download/v0.4.0/dumbtv-home-1.14-es.apk",
+    "sha256": "87921b3b90541ececa1c01c4d29bc4ce197be8db5fc188883b04d1ae598d52ce",
     "note": "Traducción local MIT; firma diferente de la versión oficial. Home depende del firmware."
   },
   {

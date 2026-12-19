@@ -16,4 +16,4 @@ No añadas permiso de internet ni dependencias como parte de una traducción.
 
 ## Actualización del código integrado
 
-dumbtv 1.14 mejora el retorno a Home al despertar tras una suspensión larga y reduce la memoria que ocupan los iconos y banners. Guard conserva en memoria sus últimos 40 eventos de diagnóstico. El modo arte y la supervisión DNS son opcionales. El catálogo español apunta al APK 1.13-es de la release 0.3.0 hasta que se publique una compilación 1.14-es con la firma de distribución. Consulta las [notas de dumbtv 1.14](https://github.com/humblemuzzu/dumbtv/releases/tag/launcher-v1.14).
+dumbtv 1.14 mejora el retorno a Home al despertar tras una suspensión larga y reduce la memoria que ocupan los iconos y banners. Guard conserva en memoria sus últimos 40 eventos de diagnóstico. El modo arte y la supervisión DNS son opcionales. El catálogo apunta al APK 1.14-es de TVLibre 0.4.0, firmado con el mismo certificado que 1.13-es. Consulta las [notas de dumbtv 1.14](https://github.com/humblemuzzu/dumbtv/releases/tag/launcher-v1.14).

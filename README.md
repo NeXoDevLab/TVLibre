@@ -22,11 +22,10 @@ específico de Fire TV. Android TV y Google TV disponen de diagnóstico ADB y un
 Incluye una CLI Python sin dependencias de pip y **dumbtv Home en español**. Puedes seguir
 la guía manual o utilizar el prompt para configurar el dispositivo con Codex.
 
-**Versión 0.3.0.** Integra **dumbtv 1.13-es**, con modo arte, fondos aurora y vídeo,
-entradas configurables al despertar o por inactividad y registros de diagnóstico de Home.
-El APK español conserva el certificado de distribución de las versiones anteriores.
-Consulta [las novedades](docs/REVISION-FUENTES-2026-12.md) y la [guía de actualización](docs/LAUNCHERS.md).
-Las fuentes de desarrollo integran dumbtv 1.14-es. El APK español de la release 0.3.0 es 1.13-es.
+**Versión 0.4.0.** Integra **dumbtv 1.14-es**, con mejoras en el regreso a Home tras
+una suspensión larga y menor consumo de memoria al cargar iconos y banners. El APK
+español conserva el certificado de distribución de las versiones anteriores.
+Consulta [las novedades](CHANGELOG.md) y la [guía de actualización](docs/LAUNCHERS.md).
 
 ## Elige tu camino
 
@@ -95,7 +94,7 @@ La limpieza no instala ni cambia el launcher automáticamente.
 
 ## Compatibilidad resumida
 
-| Dispositivo / plataforma | TVLibre 0.3 |
+| Dispositivo / plataforma | TVLibre 0.4 |
 |---|---|
 | Fire TV Stick 3.ª gen **AFTSSS**, Android 9 / SDK 28 | Modelo de referencia; lista y launcher probados. Motor nuevo: simulación y diagnóstico real. |
 | Otros Fire TV con SDK 25, 28, 29 o 30 | Diagnóstico; prueba de limpieza solo con `--experimental`. Activación Home propia a partir de SDK 28. |

@@ -1,10 +1,10 @@
 # Historial de cambios
 
-## En preparación
+## 0.4.0 — 2026-12-19
 
 - Fuentes de dumbtv 1.14-es con recuperación de Home tras suspensión larga y menor consumo de memoria al cargar iconos y banners.
 - Diagnóstico de Guard con las últimas 40 entradas en memoria.
-- APK oficial 1.14 fijado en el catálogo y 72 fichas externas de dispositivos con referencias por firmware.
+- APK español 1.14-es con el mismo certificado que 1.13-es. El catálogo fija los APK español y oficial y recoge 72 fichas externas de dispositivos con referencias por firmware.
 - Compatibilidad de Fire OS actualizada con la documentación de Amazon y diagnóstico de Cast basado en un informe de CleanYourTV.
 
 ## 0.3.0 — 2026-12-07
